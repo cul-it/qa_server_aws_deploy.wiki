@@ -17,7 +17,7 @@ Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 ### How to do the initial deploy of the production server?
 
 ##
-### How to do a redeploy production to update the QaServer image?
+### How to redeploy production with an updated ld4p/qa_authority_lookup image?
 
 
 ----
@@ -34,7 +34,10 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-s
 ### How to do the initial deploy of the staging server?
 
 ##
-### How to do deploy the staging server when it isn't currently running?
+### How to redeploy staging with an updated ld4p/qa_authority_lookup-stg image?
+
+##
+### How to redeploy the staging server when it isn't running?
 
 ##
 ### How to turn off the staging server when it is not in use?
@@ -54,7 +57,10 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 ### How to do the initial deploy of the integration server?
 
 ##
-### How to do deploy the integration server when it isn't currently running?
+### How to redeploy integration with an updated ld4p/qa_authority_lookup-int image?
+
+##
+### How to redeploy the integration server when it isn't running?
 
 ##
 ### How to turn off the integration server when it is not in use?

@@ -27,9 +27,11 @@ http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
 
 ### What image does the staging server use?
 
+Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg?region=us-east-1)
 
 ### How to do the initial deploy of the staging server?
 
+Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 
 ### How to do deploy the staging server when it isn't currently running?
 
@@ -45,6 +47,7 @@ http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
 
 ### What image does the integration server use?
 
+Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int?region=us-east-1)
 
 ### How to do the initial deploy of the integration server?
 

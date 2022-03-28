@@ -4,8 +4,13 @@
 
 ### What is the URL for the production server?
 
+This is a link to the production server in progress.  It will have a different URL once all setup is complete.
+
+http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
+
 
 ### What image does the production server use?
+
 
 
 ### How to do the initial deploy of the production server?

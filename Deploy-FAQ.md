@@ -8,14 +8,15 @@ This is a link to the production server in progress.  It will have a different U
 
 http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
 
-
+##
 ### What image does the production server use?
 
+Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 
-
+##
 ### How to do the initial deploy of the production server?
 
-
+##
 ### How to do a redeploy production to update the QaServer image?
 
 
@@ -24,18 +25,18 @@ http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
 
 ### What is the URL for the staging server?
 
-
+##
 ### What image does the staging server use?
 
 Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg?region=us-east-1)
 
+##
 ### How to do the initial deploy of the staging server?
 
-Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
-
+##
 ### How to do deploy the staging server when it isn't currently running?
 
-
+##
 ### How to turn off the staging server when it is not in use?
 
 
@@ -44,17 +45,18 @@ Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 
 ### What is the URL for the integration server?
 
-
+##
 ### What image does the integration server use?
 
 Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int?region=us-east-1)
 
+##
 ### How to do the initial deploy of the integration server?
 
-
+##
 ### How to do deploy the integration server when it isn't currently running?
 
-
+##
 ### How to turn off the integration server when it is not in use?
 
 

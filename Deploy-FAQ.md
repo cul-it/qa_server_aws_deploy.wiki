@@ -6,7 +6,7 @@
 
 This is a link to the production server in progress.  It will have a different URL once all setup is complete.
 
-http://ec2-23-22-171-28.compute-1.amazonaws.com:3000/
+https://qa-server-service.library.cornell.edu/
 
 ##
 ### What image does the production server use?
@@ -24,6 +24,8 @@ Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 ## FAQ for the staging server
 
 ### What is the URL for the staging server?
+
+https://qa-server-service-stg.library.cornell.edu/
 
 ##
 ### What image does the staging server use?
@@ -47,6 +49,8 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-s
 ## FAQ for the integration server
 
 ### What is the URL for the integration server?
+
+https://qa-server-service-int.library.cornell.edu/
 
 ##
 ### What image does the integration server use?

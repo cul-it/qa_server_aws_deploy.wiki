@@ -16,10 +16,14 @@ Public Image: https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup
 ##
 ### How to do the initial deploy of the production server?
 
+A set of CloudFormation templates is included in this repo specifically to build the infrastructure and do the initial deploy of the production server. 
+
 ##
 ### How to redeploy production with an updated ld4p/qa_authority_lookup image?
 
-
+When a new image is released, the production instance can be redeployed with an AWS CLI command:
+`aws ecs update-service --cluster <name of your cluster> --service <name of your service> --force-new-deployment`
+This is probably best done through a CI/CD process such as GitHub Actions or a Jenkins job.
 ----
 ## FAQ for the staging server
 

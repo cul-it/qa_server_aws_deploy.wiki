@@ -24,6 +24,7 @@ A set of CloudFormation templates is included in this repo specifically to build
 When a new image is released, the production instance can be redeployed with an AWS CLI command:
 `aws ecs update-service --cluster <name of your cluster> --service <name of your service> --force-new-deployment`
 This is probably best done through a CI/CD process such as GitHub Actions or a Jenkins job.
+
 ----
 ## FAQ for the staging server
 

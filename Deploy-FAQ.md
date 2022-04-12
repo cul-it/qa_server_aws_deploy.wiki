@@ -25,6 +25,11 @@ When a new image is released, the production instance can be redeployed with an 
 `aws ecs update-service --cluster <name of your cluster> --service <name of your service> --force-new-deployment`
 This is probably best done through a CI/CD process such as GitHub Actions or a Jenkins job.
 
+##
+### How to find the values of ENV variables (e.g. S3 bucket name)?
+
+
+
 ----
 ## FAQ for the staging server
 
@@ -49,6 +54,8 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-s
 ##
 ### How to turn off the staging server when it is not in use?
 
+##
+### How to find the values of ENV variables (e.g. S3 bucket name)?
 
 ----
 ## FAQ for the integration server
@@ -74,4 +81,6 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 ##
 ### How to turn off the integration server when it is not in use?
 
+##
+### How to find the values of ENV variables (e.g. S3 bucket name)?
 

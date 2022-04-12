@@ -84,3 +84,7 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 ##
 ### How to find the values of ENV variables (e.g. S3 bucket name)?
 
+* Navigate to AWS -> Services -> CloudFormation
+* search for qa-server-prerequisites
+* click tab: Parameters
+

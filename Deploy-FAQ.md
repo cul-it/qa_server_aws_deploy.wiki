@@ -82,9 +82,15 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 ### How to turn off the integration server when it is not in use?
 
 ##
-### How to find the values of ENV variables (e.g. S3 bucket name)?
+### How to find the values of ENV variables?
 
+There are two types of ENV variables (e.g. S3 bucket name), deployment and application.
+
+For ENV variables used in the deployment process, they are located at...
 * Navigate to AWS -> Services -> CloudFormation
 * search for qa-server-prerequisites
 * click tab: Parameters
+
+For ENV variables used by the application (e.g. `PREFERRED_TIME_ZONE_NAME`), they are defined in the `*.env` file in the -int S3 bucket.
+
 

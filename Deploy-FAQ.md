@@ -12,9 +12,25 @@
   * MariaDB and app run on the same physical machine in separate docker containers
   * There are two machines behind the load balancer for the purposes of bringing up a new instance and swapping which machine is live.  This happens during deploy.
 
+## Pre-process
+
+### QaServer app image
+
+[ld4p/qa_server_container](https://github.com/LD4P/qa_server_container) is the source for the QaServer app image.  The repo includes special files related to docker.
+* Dockerfile - controls the build of the image
+* docker-compose.yml - used to do a localhost deployment.  This is not used anywhere but on the localhost machine.
+* scripts
+  * bin/docker-entrypoint.sh - called from Dockerfile after all other processing is complete
+  * bin/db-wait.sh - waits for database to fully load
+  * bin/db-prepare.sh - runs db:migrate once database is running
+
+The built image is pushed to ECR.
+
 ## General Deploy Process
 
-* 
+
+
+
 
 
 

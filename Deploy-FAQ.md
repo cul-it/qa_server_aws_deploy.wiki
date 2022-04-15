@@ -1,5 +1,24 @@
 # Frequently Asked Questions for Deploying Dockerized QaServer 
 
+## Architecture
+
+* Services
+  * MariaDB - runs the latest MariaDB image
+  * QaServer app
+    * prod - runs ECR public image named [ld4p/qa_authority_lookup:latest](public.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup)
+    * stg - runs ECR private image named ld4p/qa_authority_lookup-stg
+    * int - runs ECR private image named ld4p/qa_authority_lookup-int
+* Machines
+  * MariaDB and app run on the same physical machine in separate docker containers
+  * There are two machines behind the load balancer for the purposes of bringing up a new instance and swapping which machine is live.  This happens during deploy.
+
+## General Deploy Process
+
+* 
+
+
+
+
 ## FAQ for the production server
 
 ### What is the URL for the production server?

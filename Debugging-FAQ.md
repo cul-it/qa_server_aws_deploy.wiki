@@ -1,6 +1,3 @@
-## Architecture
-
-* MariaDB and app run on the same physical machine in separate docker containers
 
 ## Connecting with ssh to the AWS machine
 

@@ -9,12 +9,12 @@
 * Click list item: the cluster name
 * Click tab: ECS Instances tab (there will be two instances listed in the table)
 * Click on instance: the one that has Running tasks == 1
-* use Public IP for ssh
+* use Private IP for ssh
 
 ### ssh into the machine
 
 ```
-ssh -i _PATH_TO_SSH_PEM_ ec2-user@_PUBLIC_IP_
+ssh -i _PATH_TO_SSH_PEM_ ec2-user@_PRIVATE_IP_
 ```
 
 ### Connect to database

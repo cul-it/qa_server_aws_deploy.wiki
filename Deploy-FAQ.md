@@ -113,6 +113,23 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 ##
 ### How to redeploy the integration server when it isn't running?
 
+* Navigate to: cul-it/qa_server_aws_deploy -> Actions -> [redeploy-int](https://github.com/cul-it/qa_server_aws_deploy/actions/workflows/deploy-int.yml)
+* At top of workflow runs table, click drop list: Run workflow
+* Almost always, leave selected: Branch: dev  (but can select another branch for deploy when debugging)
+* Run workflow
+
+#### Check status of deploy in AWS
+
+* Navigate to: AWS -> ECS -> Clusters -> 
+* Click cluster name: lookup-int-deploy-cluster
+* Click tab: Tasks
+* Click first Task's ID in Task column
+* Click tab: Logs
+* Click select a container drop list and choose: qa_server_app
+* scroll down through log messages 
+
+_Note: You don't see all lines on the current log page. Need to scroll down before going to next page._
+
 ##
 ### How to turn off the integration server when it is not in use?
 

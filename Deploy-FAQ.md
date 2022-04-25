@@ -43,6 +43,8 @@ This is a link to the production server in progress.  It will have a different U
 
 https://qa-server-service.library.cornell.edu/
 
+_NOTE: Need to update sync-s3-prod github action if this URL changes._
+
 ##
 ### What image does the production server use?
 
@@ -72,6 +74,8 @@ This is probably best done through a CI/CD process such as GitHub Actions or a J
 
 https://qa-server-service-stg.library.cornell.edu/
 
+_NOTE: Need to update sync-s3-stg github action if this URL changes._
+
 ##
 ### What image does the staging server use?
 
@@ -98,6 +102,8 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-s
 ### What is the URL for the integration server?
 
 https://qa-server-service-int.library.cornell.edu/
+
+_NOTE: Need to update sync-s3-int github action if this URL changes._
 
 ##
 ### What image does the integration server use?

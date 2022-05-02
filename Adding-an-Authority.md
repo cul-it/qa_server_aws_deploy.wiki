@@ -17,7 +17,7 @@ There are several GitHub Actions that perform the required steps.  For integrati
 
 The following describe how to run each of the GitHub Actions related to adding new authorities to the application.
 
-_NOTE: The instructions are for the production machine (`-prod`).  The same instructions can be used to update the integration and staging machines by changing `-prod` to `-int` and -stg`, respectively.
+_NOTE: The instructions are for the production machine (`-prod`).  The same instructions can be used to update the integration and staging machines by changing `-prod` to `-int` and `-stg`, respectively.
 
 ### Sync with S3
 

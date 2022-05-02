@@ -24,7 +24,7 @@ _NOTE: The instructions are for the production machine (`-prod`).  The same inst
 * [cul-it/qa_server_aws_deploy -> Actions](https://github.com/cul-it/qa_server_aws_deploy/actions)  (tab)
 * click: `sync-s3-prod` (in the left side bar)
 * click: `Run workflow` (above table of recently run workflows)
-* select: `main` branch (keep as default `dev` branch for integration)
+* select: `main` branch (keep as default `dev` branch for integration; use `main` for staging and production)
 * click button: Run workflow
 
 ### Reload authorities
@@ -38,6 +38,6 @@ _WAIT: You have to wait one hour for the synchronization process to fully comple
 * [cul-it/qa_server_aws_deploy -> Actions](https://github.com/cul-it/qa_server_aws_deploy/actions)  (tab)
 * click: `reload-auths-prod` (in the left side bar)
 * click: `Run workflow` (above table of recently run workflows)
-* select: `main` branch
+* select: `dev` branch (branch doesn't really matter because this kicks off a process in the application)
 * click button: Run workflow
  

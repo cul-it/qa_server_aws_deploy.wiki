@@ -27,12 +27,12 @@ docker ps
 * copy container id for mariadb:latest
 * connect to the container
 ```
-docker exec -it _CONTAINER_ID_
+docker exec -it _CONTAINER_ID_ /bin/bash
 ```
 * startup MySQL CLI
 ```
-mysql -u _APP_USER_FROM_ENV_ -p
-Enter password:
+mysql -h localhost -u root -p
+Enter password: <get root password from _ENVIRONMENT_.env>
 ```
 * select the app database
 ```

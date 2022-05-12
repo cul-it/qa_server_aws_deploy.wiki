@@ -58,11 +58,13 @@ docker exec -it _CONTAINER_ID_ /bin/bash
 ls
 ```
 
+#### Interactive debugging
 
-
-
+You can run the rails console by executing:
+```
+bundle exec rails c
 ```
 
+#### Restart application
 
-
-docker exec -it _CONTAINER_ID_
+TBD

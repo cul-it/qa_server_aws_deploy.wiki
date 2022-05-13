@@ -10,5 +10,5 @@ The monitor status page is supposed to update the up/down history once a day aro
 * Pingdom reports this by sending me (and probably @gdelisle) an email and posting to the qa_server_status slack channel.
 * You will see 2 reports.  One for it going down at 3:10am and a second for it coming back up at 4:10am if no errors occurred in the connection tests.
 
-NOTE: The monitor status page will return an error if any of the authorities fails its connection tests.  So Pingdom will continue to see the page as down even once the cache is updated and the page loads fine.  This is intentional to allow the page to report when there is an outage.
+_NOTE: The monitor status page will return an error if any of the authorities fails its connection tests.  So Pingdom will continue to see the page as down even once the cache is updated and the page loads fine.  This is intentional to allow the page to report when there is an outage._
 

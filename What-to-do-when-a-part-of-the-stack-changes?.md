@@ -1,6 +1,8 @@
 A change in Questioning Authority (QA) happens when a new release of QA becomes available.  You can track changes to QA at [rubygems.org/gems/qa](https://rubygems.org/gems/qa).
 
-If you want to change the QA version, you will need to...
+If you want to change the QA version, you will need to do all the steps below.
+
+If you made changes to the Admin UI in LD4P/qa_server, after making changes through the regular PR process, start at 2.3 in the steps below.
 
 1. check that the new QA version is compatible with the restrictions defined in [LD4P/qa_server qa_server.gemspec](https://github.com/LD4P/qa_server/blob/main/qa_server.gemspec)
    1. If NOT, update the version restrictions in LD4P/qa_server and release a new version of the engine.  _NOTE: Depending on the changes in QA, you may have to update code in LD4P/qa_server to make it compatible with the new version of QA._
@@ -19,4 +21,5 @@ If you want to change the QA version, you will need to...
       2. test on http://lookup-stg.ld4l.org
    8. When happy, create a release in GitHub from the `main` branch.  This will trigger a build and deploy of the branches tagged code to the [production public image of the lookup server](https://gallery.ecr.aws/u8a1v5x2/ld4p/qa_authority_lookup).  The images will be tagged `:latest` and with the version in `/VERSION`.
 3. Redeploy cul-it/qa_server_aws_deploy using GitHub action `redeploy-prod` to put it in production at http://lookup.ld4l.org.
- 
+
+

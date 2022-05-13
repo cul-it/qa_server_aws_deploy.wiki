@@ -1,4 +1,6 @@
-The final deployment of the QA Lookup Service depends on several other repositories.  Some are maintained by LD4P.  Some are maintained by Samvera.
+The final deployment of the QA Lookup Service depends on several other repositories.  Some are maintained by LD4P.  Some are maintained by Samvera.  
+
+In this diagram, Questioning Authority is the base upon which the upper layers are built.
 
 [![cul-it/qa_server_aws_deploy](https://user-images.githubusercontent.com/6855473/168384562-fe51dece-c730-4a17-97c1-684ac5021839.png)](https://github.com/cul-it/qa_server_aws_deploy)
 

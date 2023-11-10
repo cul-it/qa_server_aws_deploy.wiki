@@ -28,13 +28,6 @@ The built image is pushed to ECR.
 
 ## General Deploy Process
 
-
-
-
-
-
-
-
 ## FAQ for the production server
 
 ### What is the URL for the production server?
@@ -58,14 +51,8 @@ A set of CloudFormation templates is included in this repo specifically to build
 ##
 ### How to redeploy production with an updated ld4p/qa_authority_lookup image?
 
-When a new image is released, the production instance can be redeployed with an AWS CLI command:
+When a new image is released, the production instance can be redeployed with the [redeploy-prod GitHub Action](https://github.com/cul-it/qa_server_aws_deploy/actions/workflows/deploy-prod.yml), which uses an AWS CLI command:
 `aws ecs update-service --cluster <name of your cluster> --service <name of your service> --force-new-deployment`
-This is probably best done through a CI/CD process such as GitHub Actions or a Jenkins job.
-
-##
-### How to find the values of ENV variables (e.g. S3 bucket name)?
-
-
 
 ----
 ## FAQ for the staging server
@@ -82,19 +69,9 @@ _NOTE: Need to update sync-s3-stg github action if this URL changes._
 Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-stg?region=us-east-1)
 
 ##
-### How to do the initial deploy of the staging server?
-
-##
 ### How to redeploy staging with an updated ld4p/qa_authority_lookup-stg image?
 
-##
-### How to redeploy the staging server when it isn't running?
-
-##
-### How to turn off the staging server when it is not in use?
-
-##
-### How to find the values of ENV variables (e.g. S3 bucket name)?
+When a new image is released, the staging instance can be redeployed with the [redeploy-stg GitHub Action](https://github.com/cul-it/qa_server_aws_deploy/actions/workflows/deploy-stg.yml).
 
 ----
 ## FAQ for the integration server
@@ -111,10 +88,9 @@ _NOTE: Need to update sync-s3-int github action if this URL changes._
 Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int](https://us-east-1.console.aws.amazon.com/ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-int?region=us-east-1)
 
 ##
-### How to do the initial deploy of the integration server?
-
-##
 ### How to redeploy integration with an updated ld4p/qa_authority_lookup-int image?
+
+When a new image is released, the integration instance can be redeployed with the [redeploy-int GitHub Action](https://github.com/cul-it/qa_server_aws_deploy/actions/workflows/deploy-int.yml).
 
 ##
 ### How to redeploy the integration server when it isn't running?
@@ -135,9 +111,6 @@ Private Image: [ecr/repositories/private/092831676293/ld4p/qa_authority_lookup-i
 * scroll down through log messages 
 
 _Note: You don't see all lines on the current log page. Need to scroll down before going to next page._
-
-##
-### How to turn off the integration server when it is not in use?
 
 ##
 ### How to find the values of ENV variables?
